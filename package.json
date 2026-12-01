@@ -42,7 +42,7 @@
     "markdown-it-sub": "^2.0.0",
     "markdown-it-sup": "^2.0.0",
     "object-assign": "^4.1.1",
-    "terser": "^5.44.0",
+    "terser": "^5.51.4",
     "uslug": "^1.0.4"
   },
   "engines": {
